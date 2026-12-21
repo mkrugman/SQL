@@ -29,7 +29,7 @@ FROM `bellabeat-case-study-397404.FitBase_Data.Daily_Steps`
 Group By Person_id;
 
 
---Finding the sum of all the time spent on every type of activity and comparing it to the calorie intake of each individual
+--Finding the sum of all time spent on every type of activity and comparing it to the calorie intake of each individual
 
 SELECT Id, sum(VeryActiveMinutes + FairlyActiveMinutes + LightlyActiveMinutes + SedentaryMinutes) AS Total_Minutes_Of_Activity,Calories 
 FROM `bellabeat-case-study-397404.FitBase_Data.Daily_activity`
