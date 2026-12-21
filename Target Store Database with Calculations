@@ -23,6 +23,6 @@ ORDER BY priority asc;
 SELECT * FROM Target
 GROUP BY aisle;
 
---What is the total price of this trip? 
+--What is the total price of this trip 
 SELECT SUM(price) AS Total FROM Target;
 SELECT ROUND(49.30000000000001,2);
