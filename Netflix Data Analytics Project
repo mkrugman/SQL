@@ -89,7 +89,7 @@ SELECT * FROM "netflix_titles_info" ORDER BY date_added desc
 Select * FROM "netflix_titles_info" ORDER BY title asc;
 
 
---To figure out who the Director is for the movie The Starling
+--To figure out who the director is for the movie The Starling
 
 SELECT
 a.director,
